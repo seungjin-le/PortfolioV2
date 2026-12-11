@@ -71,7 +71,7 @@
   resolved "https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.29.17.tgz#07c7f29164002a95fc8143f2f83c16dfc5d363a0"
   integrity sha512-pC/HCNB1loXYCLB9S7FDieWKJiXH8LJTUGFvVAm+7hWUKBjL07EcvVITNH9KlXdS/TTSbChZHZCYx/yag6LbRw==
 
-"@babel/core@^7.21.3", "@babel/core@^7.23.7", "@babel/core@^7.28.4", "@babel/core@^7.29.0":
+"@babel/core@^7.21.3", "@babel/core@^7.23.7", "@babel/core@^7.29.0":
   version "7.29.0"
   resolved "https://registry.npmjs.org/@babel/core/-/core-7.29.0.tgz"
   integrity sha512-CGOfOJqWjg2qW/Mb6zNsDm+u5vFQ8DxXfbM09z69p5Z6+mE1ikP2jUXw+j42Pf1XTYED2Rni5f95npYeuwMDQA==
@@ -113,7 +113,7 @@
     json5 "^2.2.3"
     semver "^6.3.1"
 
-"@babel/generator@^7.28.3", "@babel/generator@^7.29.0":
+"@babel/generator@^7.29.0":
   version "7.29.1"
   resolved "https://registry.npmjs.org/@babel/generator/-/generator-7.29.1.tgz"
   integrity sha512-qsaF+9Qcm2Qv8SRIMMscAvG4O3lJ0F1GuMo5HR/Bp02LopNgnZBC/EkbevHFeGs4ls/oPz9v+Bsmzbkbe+0dUw==
@@ -252,7 +252,7 @@
     "@babel/template" "^7.29.17"
     "@babel/types" "^7.29.17"
 
-"@babel/parser@^7.1.0", "@babel/parser@^7.20.7", "@babel/parser@^7.23.6", "@babel/parser@^7.28.4", "@babel/parser@^7.28.6", "@babel/parser@^7.29.0":
+"@babel/parser@^7.1.0", "@babel/parser@^7.20.7", "@babel/parser@^7.23.6", "@babel/parser@^7.28.6", "@babel/parser@^7.29.0":
   version "7.29.0"
   resolved "https://registry.npmjs.org/@babel/parser/-/parser-7.29.0.tgz"
   integrity sha512-IyDgFV5GeDUVX4YdF/3CPULtVGSXXMLh1xVIgdCgxApktqnQV0r7/8Nqthg+8YLGaAtdyIlo2qIdZrbCv4+7ww==
@@ -303,7 +303,7 @@
     "@babel/parser" "^7.29.17"
     "@babel/types" "^7.29.17"
 
-"@babel/traverse@^7.23.7", "@babel/traverse@^7.28.4", "@babel/traverse@^7.28.6", "@babel/traverse@^7.29.0":
+"@babel/traverse@^7.23.7", "@babel/traverse@^7.28.6", "@babel/traverse@^7.29.0":
   version "7.29.0"
   resolved "https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.0.tgz"
   integrity sha512-4HPiQr0X7+waHfyXPZpWPfWL/J7dcN1mx9gL6WdQVMbPnF3+ZhSMs8tCxN7oHddJE9fhNE7+lxdnlyemKfJRuA==
@@ -329,7 +329,7 @@
     "@babel/types" "^7.29.18"
     debug "^4.3.1"
 
-"@babel/types@^7.0.0", "@babel/types@^7.20.7", "@babel/types@^7.21.3", "@babel/types@^7.23.6", "@babel/types@^7.26.0", "@babel/types@^7.28.2", "@babel/types@^7.28.4", "@babel/types@^7.28.6", "@babel/types@^7.29.0":
+"@babel/types@^7.0.0", "@babel/types@^7.20.7", "@babel/types@^7.21.3", "@babel/types@^7.23.6", "@babel/types@^7.26.0", "@babel/types@^7.28.2", "@babel/types@^7.28.6", "@babel/types@^7.29.0":
   version "7.29.0"
   resolved "https://registry.npmjs.org/@babel/types/-/types-7.29.0.tgz"
   integrity sha512-LwdZHpScM4Qz8Xw2iKSzS+cfglZzJGvofQICy7W7v4caru4EaAmyUuO6BGrbyQ2mYV11W0U8j5mBhd14dd3B0A==
@@ -749,51 +749,6 @@
   resolved "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.57.1.tgz"
   integrity sha512-mxRFDdHIWRxg3UfIIAwCm6NzvxG0jDX/wBN6KsQFTvKFqqg9vTrWUE68qEjHt19A5wwx5X5aUi2zuZT7YR0jrA==
 
-"@solid-primitives/event-listener@^2.4.3":
-  version "2.4.3"
-  resolved "https://registry.npmjs.org/@solid-primitives/event-listener/-/event-listener-2.4.3.tgz"
-  integrity sha512-h4VqkYFv6Gf+L7SQj+Y6puigL/5DIi7x5q07VZET7AWcS+9/G3WfIE9WheniHWJs51OEkRB43w6lDys5YeFceg==
-  dependencies:
-    "@solid-primitives/utils" "^6.3.2"
-
-"@solid-primitives/keyboard@^1.3.3":
-  version "1.3.3"
-  resolved "https://registry.npmjs.org/@solid-primitives/keyboard/-/keyboard-1.3.3.tgz"
-  integrity sha512-9dQHTTgLBqyAI7aavtO+HnpTVJgWQA1ghBSrmLtMu1SMxLPDuLfuNr+Tk5udb4AL4Ojg7h9JrKOGEEDqsJXWJA==
-  dependencies:
-    "@solid-primitives/event-listener" "^2.4.3"
-    "@solid-primitives/rootless" "^1.5.2"
-    "@solid-primitives/utils" "^6.3.2"
-
-"@solid-primitives/resize-observer@^2.1.3":
-  version "2.1.3"
-  resolved "https://registry.npmjs.org/@solid-primitives/resize-observer/-/resize-observer-2.1.3.tgz"
-  integrity sha512-zBLje5E06TgOg93S7rGPldmhDnouNGhvfZVKOp+oG2XU8snA+GoCSSCz1M+jpNAg5Ek2EakU5UVQqL152WmdXQ==
-  dependencies:
-    "@solid-primitives/event-listener" "^2.4.3"
-    "@solid-primitives/rootless" "^1.5.2"
-    "@solid-primitives/static-store" "^0.1.2"
-    "@solid-primitives/utils" "^6.3.2"
-
-"@solid-primitives/rootless@^1.5.2":
-  version "1.5.2"
-  resolved "https://registry.npmjs.org/@solid-primitives/rootless/-/rootless-1.5.2.tgz"
-  integrity sha512-9HULb0QAzL2r47CCad0M+NKFtQ+LrGGNHZfteX/ThdGvKIg2o2GYhBooZubTCd/RTu2l2+Nw4s+dEfiDGvdrrQ==
-  dependencies:
-    "@solid-primitives/utils" "^6.3.2"
-
-"@solid-primitives/static-store@^0.1.2":
-  version "0.1.2"
-  resolved "https://registry.npmjs.org/@solid-primitives/static-store/-/static-store-0.1.2.tgz"
-  integrity sha512-ReK+5O38lJ7fT+L6mUFvUr6igFwHBESZF+2Ug842s7fvlVeBdIVEdTCErygff6w7uR6+jrr7J8jQo+cYrEq4Iw==
-  dependencies:
-    "@solid-primitives/utils" "^6.3.2"
-
-"@solid-primitives/utils@^6.3.2":
-  version "6.3.2"
-  resolved "https://registry.npmjs.org/@solid-primitives/utils/-/utils-6.3.2.tgz"
-  integrity sha512-hZ/M/qr25QOCcwDPOHtGjxTD8w2mNyVAYvcfgwzBHq2RwNqHNdDNsMZYap20+ruRwW4A3Cdkczyoz0TSxLCAPQ==
-
 "@svgr/babel-plugin-add-jsx-attribute@8.0.0":
   version "8.0.0"
   resolved "https://registry.npmjs.org/@svgr/babel-plugin-add-jsx-attribute/-/babel-plugin-add-jsx-attribute-8.0.0.tgz"
@@ -984,102 +939,10 @@
     "@tailwindcss/oxide" "4.1.18"
     tailwindcss "4.1.18"
 
-"@tanstack/devtools-client@0.0.3":
-  version "0.0.3"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-client/-/devtools-client-0.0.3.tgz"
-  integrity sha512-kl0r6N5iIL3t9gGDRAv55VRM3UIyMKVH83esRGq7xBjYsRLe/BeCIN2HqrlJkObUXQMKhy7i8ejuGOn+bDqDBw==
-  dependencies:
-    "@tanstack/devtools-event-client" "^0.3.3"
-
-"@tanstack/devtools-client@0.0.5":
-  version "0.0.5"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-client/-/devtools-client-0.0.5.tgz"
-  integrity sha512-hsNDE3iu4frt9cC2ppn1mNRnLKo2uc1/1hXAyY9z4UYb+o40M2clFAhiFoo4HngjfGJDV3x18KVVIq7W4Un+zA==
-  dependencies:
-    "@tanstack/devtools-event-client" "^0.4.0"
-
-"@tanstack/devtools-event-bus@0.3.3":
-  version "0.3.3"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-event-bus/-/devtools-event-bus-0.3.3.tgz"
-  integrity sha512-lWl88uLAz7ZhwNdLH6A3tBOSEuBCrvnY9Fzr5JPdzJRFdM5ZFdyNWz1Bf5l/F3GU57VodrN0KCFi9OA26H5Kpg==
-  dependencies:
-    ws "^8.18.3"
-
-"@tanstack/devtools-event-client@^0.3.3":
-  version "0.3.5"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-event-client/-/devtools-event-client-0.3.5.tgz"
-  integrity sha512-RL1f5ZlfZMpghrCIdzl6mLOFLTuhqmPNblZgBaeKfdtk5rfbjykurv+VfYydOFXj0vxVIoA2d/zT7xfD7Ph8fw==
-
-"@tanstack/devtools-event-client@^0.4.0":
-  version "0.4.0"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-event-client/-/devtools-event-client-0.4.0.tgz"
-  integrity sha512-RPfGuk2bDZgcu9bAJodvO2lnZeHuz4/71HjZ0bGb/SPg8+lyTA+RLSKQvo7fSmPSi8/vcH3aKQ8EM9ywf1olaw==
-
-"@tanstack/devtools-ui@0.4.4":
-  version "0.4.4"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-ui/-/devtools-ui-0.4.4.tgz"
-  integrity sha512-5xHXFyX3nom0UaNfiOM92o6ziaHjGo3mcSGe2HD5Xs8dWRZNpdZ0Smd0B9ddEhy0oB+gXyMzZgUJb9DmrZV0Mg==
-  dependencies:
-    clsx "^2.1.1"
-    goober "^2.1.16"
-    solid-js "^1.9.9"
-
-"@tanstack/devtools-vite@^0.3.11":
-  version "0.3.12"
-  resolved "https://registry.npmjs.org/@tanstack/devtools-vite/-/devtools-vite-0.3.12.tgz"
-  integrity sha512-fGJgu4xUhKmGk+a+/aHD8l5HKVk6+ObA+6D3YC3xCXbai/YmaGhztqcZf1tKUqjZyYyQLHsjqmKzvJgVpQP1jw==
-  dependencies:
-    "@babel/core" "^7.28.4"
-    "@babel/generator" "^7.28.3"
-    "@babel/parser" "^7.28.4"
-    "@babel/traverse" "^7.28.4"
-    "@babel/types" "^7.28.4"
-    "@tanstack/devtools-client" "0.0.5"
-    "@tanstack/devtools-event-bus" "0.3.3"
-    chalk "^5.6.2"
-    launch-editor "^2.11.1"
-    picomatch "^4.0.3"
-
-"@tanstack/devtools@0.7.0":
-  version "0.7.0"
-  resolved "https://registry.npmjs.org/@tanstack/devtools/-/devtools-0.7.0.tgz"
-  integrity sha512-AlAoCqJhWLg9GBEaoV1g/j+X/WA1aJSWOsekxeuZpYeS2hdVuKAjj04KQLUMJhtLfNl2s2E+TCj7ZRtWyY3U4w==
-  dependencies:
-    "@solid-primitives/event-listener" "^2.4.3"
-    "@solid-primitives/keyboard" "^1.3.3"
-    "@solid-primitives/resize-observer" "^2.1.3"
-    "@tanstack/devtools-client" "0.0.3"
-    "@tanstack/devtools-event-bus" "0.3.3"
-    "@tanstack/devtools-ui" "0.4.4"
-    clsx "^2.1.1"
-    goober "^2.1.16"
-    solid-js "^1.9.9"
-
 "@tanstack/history@1.162.4":
   version "1.162.4"
   resolved "https://registry.npmjs.org/@tanstack/history/-/history-1.162.4.tgz#bbb72e9d2ad8885fc7beafcbd97ed34b2cd38d1b"
   integrity sha512-utTS5L2OkeYUzXGohL1Z8sefu1GLNOJcxe8Hd6iIdc/Xo1K1nDB2JEp4iSFhvYh33xKC9V91TxrS8qfrpoKobQ==
-
-"@tanstack/react-devtools@^0.7.0":
-  version "0.7.11"
-  resolved "https://registry.npmjs.org/@tanstack/react-devtools/-/react-devtools-0.7.11.tgz"
-  integrity sha512-a2Lmz8x+JoDrsU6f7uKRcyyY+k8mA/n5mb9h7XJ3Fz/y3+sPV9t7vAW1s5lyNkQyyDt6V1Oim99faLthoJSxMw==
-  dependencies:
-    "@tanstack/devtools" "0.7.0"
-
-"@tanstack/react-router-devtools@^1.132.0":
-  version "1.159.5"
-  resolved "https://registry.npmjs.org/@tanstack/react-router-devtools/-/react-router-devtools-1.159.5.tgz"
-  integrity sha512-IIyomu+ypWTxyoYT32mxamVmdTs7ZCGcTbdj7HVvtD3xp1lvo/bwRXj9oERENmb+OAPOaWF2doRYC/pmKjK5vg==
-  dependencies:
-    "@tanstack/router-devtools-core" "1.159.4"
-
-"@tanstack/react-router-ssr-query@^1.131.7":
-  version "1.159.5"
-  resolved "https://registry.npmjs.org/@tanstack/react-router-ssr-query/-/react-router-ssr-query-1.159.5.tgz"
-  integrity sha512-r/Um9DASjmaTdiyXA3cpooGLrSD1BlcXUNsRz4zAlvD38m0gIFvaykOM2Naztqm9H+2CJkocRZp2/kR69Xcmyg==
-  dependencies:
-    "@tanstack/router-ssr-query-core" "1.159.4"
 
 "@tanstack/react-router@1.170.41":
   version "1.170.41"
@@ -1156,15 +1019,6 @@
     seroval "^1.6.7"
     seroval-plugins "^1.6.7"
 
-"@tanstack/router-devtools-core@1.159.4":
-  version "1.159.4"
-  resolved "https://registry.npmjs.org/@tanstack/router-devtools-core/-/router-devtools-core-1.159.4.tgz"
-  integrity sha512-qMUeIv+6n1mZOcO2raCIbdOeDeMpJEmgm6oMs/nWEG61lYrzJYaCcpBTviAX0nRhSiQSUCX9cHiosUEA0e2HAw==
-  dependencies:
-    clsx "^2.1.1"
-    goober "^2.1.16"
-    tiny-invariant "^1.3.3"
-
 "@tanstack/router-generator@1.167.40":
   version "1.167.40"
   resolved "https://registry.npmjs.org/@tanstack/router-generator/-/router-generator-1.167.40.tgz#2bb0aa6aaf513cb99f638f3e680246b6040f45b1"
@@ -1193,11 +1047,6 @@
     chokidar "^5.0.0"
     unplugin "^3.3.0"
     zod "^4.5.4"
-
-"@tanstack/router-ssr-query-core@1.159.4":
-  version "1.159.4"
-  resolved "https://registry.npmjs.org/@tanstack/router-ssr-query-core/-/router-ssr-query-core-1.159.4.tgz"
-  integrity sha512-zqgJaf8iTk2ugrJqvU+b8NnFf3MKcnFaurtlp5tP38lNHQGW4En9UaOBOou/6zYZMlKQBcvqxSGJiwaLIyTK2g==
 
 "@tanstack/router-utils@1.162.3":
   version "1.162.3"
@@ -1569,11 +1418,6 @@ chai@^5.2.0:
     loupe "^3.1.0"
     pathval "^2.0.0"
 
-chalk@^5.6.2:
-  version "5.6.2"
-  resolved "https://registry.npmjs.org/chalk/-/chalk-5.6.2.tgz"
-  integrity sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==
-
 check-error@^2.1.1:
   version "2.1.3"
   resolved "https://registry.npmjs.org/check-error/-/check-error-2.1.3.tgz"
@@ -1585,11 +1429,6 @@ chokidar@^5.0.0:
   integrity sha512-TQMmc3w+5AxjpL8iIiwebF73dRDF4fBIieAqGn9RGCWaEVwQ6Fb2cGe31Yns0RRIzii5goJ1Y7xbMwo1TxMplw==
   dependencies:
     readdirp "^5.0.0"
-
-clsx@^2.1.1:
-  version "2.1.1"
-  resolved "https://registry.npmjs.org/clsx/-/clsx-2.1.1.tgz"
-  integrity sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA==
 
 convert-source-map@^2.0.0:
   version "2.0.0"
@@ -1629,7 +1468,7 @@ cssstyle@^5.3.4:
     css-tree "^3.1.0"
     lru-cache "^11.2.4"
 
-csstype@^3.1.0, csstype@^3.2.2:
+csstype@^3.2.2:
   version "3.2.3"
   resolved "https://registry.npmjs.org/csstype/-/csstype-3.2.3.tgz"
   integrity sha512-z1HGKcYy2xA8AGQfwrn0PAy+PB7X/GSj3UVJW9qKyn43xWa+gl5nXmU4qqLMRzWVLFC8KusUX8T/0kCiOYpAIQ==
@@ -1806,11 +1645,6 @@ globrex@^0.1.2:
   resolved "https://registry.npmjs.org/globrex/-/globrex-0.1.2.tgz"
   integrity sha512-uHJgbwAMwNFf5mLst7IWLNg14x1CkeqglJb/K3doi4dw6q2IvAAmM/Y81kevy83wP+Sst+nutFTYOGg3d1lsxg==
 
-goober@^2.1.16:
-  version "2.1.18"
-  resolved "https://registry.npmjs.org/goober/-/goober-2.1.18.tgz"
-  integrity sha512-2vFqsaDVIT9Gz7N6kAL++pLpp41l3PfDuusHcjnGLfR6+huZkl6ziX+zgVC3ZxpqWhzH6pyDdGrCeDhMIvwaxw==
-
 graceful-fs@^4.2.4:
   version "4.2.11"
   resolved "https://registry.npmjs.org/graceful-fs/-/graceful-fs-4.2.11.tgz"
@@ -1937,14 +1771,6 @@ json5@^2.2.3:
   version "2.2.3"
   resolved "https://registry.npmjs.org/json5/-/json5-2.2.3.tgz"
   integrity sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg==
-
-launch-editor@^2.11.1:
-  version "2.12.0"
-  resolved "https://registry.npmjs.org/launch-editor/-/launch-editor-2.12.0.tgz"
-  integrity sha512-giOHXoOtifjdHqUamwKq6c49GzBdLjvxrd2D+Q4V6uOHopJv7p9VJxikDsQ/CBXZbEITgUqSVHXLTG3VhPP1Dg==
-  dependencies:
-    picocolors "^1.1.1"
-    shell-quote "^1.8.3"
 
 lightningcss-android-arm64@1.30.2:
   version "1.30.2"
@@ -2358,25 +2184,10 @@ seroval-plugins@^1.6.7:
   resolved "https://registry.npmjs.org/seroval-plugins/-/seroval-plugins-1.9.0.tgz#117c220a83af0106ba87c8ce6eadd52ce6dbb352"
   integrity sha512-ddtf+2TXibqr8vjqbRCgszdiXrP8Zj1J6Xp+oyJHSIAv2ug66FCjBlJfjYYZEs3UUn9J4QuKxlGMpaFS9+YsEg==
 
-seroval-plugins@~1.5.0:
-  version "1.5.0"
-  resolved "https://registry.npmjs.org/seroval-plugins/-/seroval-plugins-1.5.0.tgz"
-  integrity sha512-EAHqADIQondwRZIdeW2I636zgsODzoBDwb3PT/+7TLDWyw1Dy/Xv7iGUIEXXav7usHDE9HVhOU61irI3EnyyHA==
-
 seroval@^1.6.7:
   version "1.9.1"
   resolved "https://registry.npmjs.org/seroval/-/seroval-1.9.1.tgz#6658700d68e90d4919b21581140e902b72bf8e1d"
   integrity sha512-sbu29ChyHTsd9QlGijwu1O89KPToJWudE2rIZAjybMd7jfZv3ZeWG2XUxhmI6JZPQityPb6MI0c6NmfqYuNfKg==
-
-seroval@~1.5.0:
-  version "1.5.0"
-  resolved "https://registry.npmjs.org/seroval/-/seroval-1.5.0.tgz"
-  integrity sha512-OE4cvmJ1uSPrKorFIH9/w/Qwuvi/IMcGbv5RKgcJ/zjA/IohDLU6SVaxFN9FwajbP7nsX0dQqMDes1whk3y+yw==
-
-shell-quote@^1.8.3:
-  version "1.8.3"
-  resolved "https://registry.npmjs.org/shell-quote/-/shell-quote-1.8.3.tgz"
-  integrity sha512-ObmnIF4hXNg1BqhnHmgbDETF8dLPCggZWBjkQfhZpbszZnYur5DUljTcCHii5LC3J5E0yeO/1LIMyH+UvHQgyw==
 
 siginfo@^2.0.0:
   version "2.0.0"
@@ -2390,15 +2201,6 @@ snake-case@^3.0.4:
   dependencies:
     dot-case "^3.0.4"
     tslib "^2.0.3"
-
-solid-js@^1.9.9:
-  version "1.9.11"
-  resolved "https://registry.npmjs.org/solid-js/-/solid-js-1.9.11.tgz"
-  integrity sha512-WEJtcc5mkh/BnHA6Yrg4whlF8g6QwpmXXRg4P2ztPmcKeHHlH4+djYecBLhSpecZY2RRECXYUwIc/C2r3yzQ4Q==
-  dependencies:
-    csstype "^3.1.0"
-    seroval "~1.5.0"
-    seroval-plugins "~1.5.0"
 
 source-map-js@^1.0.1, source-map-js@^1.2.1:
   version "1.2.1"
@@ -2451,11 +2253,6 @@ tapable@^2.3.0:
   version "2.3.0"
   resolved "https://registry.npmjs.org/tapable/-/tapable-2.3.0.tgz"
   integrity sha512-g9ljZiwki/LfxmQADO3dEY1CbpmXT5Hm2fJ+QaGKwSXUylMybePR7/67YW7jOrrvjEgL1Fmz5kzyAjWVWLlucg==
-
-tiny-invariant@^1.3.3:
-  version "1.3.3"
-  resolved "https://registry.npmjs.org/tiny-invariant/-/tiny-invariant-1.3.3.tgz"
-  integrity sha512-+FbBPE1o9QAYvviau/qC5SE3caw21q3xkvWKBtja5vgqOWIHHJ3ioaq1VPfn/Szqctz2bU/oYeKd9/z5BL+PVg==
 
 tinybench@^2.9.0:
   version "2.9.0"
