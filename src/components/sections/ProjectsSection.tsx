@@ -9,20 +9,20 @@ const ProjectsSection = () => {
         <SectionTitle label="Projects" />
 
         <div className="flex-col-start-start w-full gap-8">
-          {PROJECTS.map((project, i) => (
-            <article key={i} className="group flex-col-start-start m:p-5 border-n200 w-full gap-5 rounded-2xl border bg-white p-8 transition-shadow hover:shadow-lg">
+          {PROJECTS.map((project) => (
+            <article key={project.title} className="group flex-col-start-start m:p-5 border-n200 w-full gap-5 rounded-2xl border bg-white p-8 transition-shadow hover:shadow-lg">
               {/* Header */}
-              <div className="flex-row-center-between m:flex-col m:items-start m:gap-2 w-full">
+              <div className="flex w-full flex-col items-start gap-4 md:flex-row md:flex-wrap md:justify-between">
                 <div className="flex-col-start-start gap-1">
                   <h3 className="text-t24 m:text-[20px] text-n900">{project.title}</h3>
-                  <div className="flex-row-center mt-1 gap-3">
-                    <span className="text-b14 text-n500">{project.period}</span>
-                    <span className="text-b14 text-p500">{project.role}</span>
+                  <div className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
+                    <span className="text-b14p text-n600">{project.period}</span>
+                    <span className="text-b14p text-p800">{project.role}</span>
                   </div>
                 </div>
 
                 {project.links && (
-                  <div className="flex-row-center gap-3">
+                  <div className="flex flex-wrap gap-3">
                     {project.links.map((link) => (
                       <a
                         key={link.label}
@@ -50,6 +50,18 @@ const ProjectsSection = () => {
                   </li>
                 ))}
               </ul>
+              {project.details && (
+                <details className="border-n200 w-full rounded-xl border">
+                  <summary className="text-b14p text-n900 hover:bg-n50 focus-visible:ring-p600 cursor-pointer rounded-xl px-4 py-3 font-medium focus-visible:ring-2">
+                    {project.details.title}
+                  </summary>
+                  <ul className="text-b14p text-n700 mx-4 mb-4 list-disc space-y-2 pl-5">
+                    {project.details.highlights.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </details>
+              )}
               {/* Tech Stack */}
               <div className="flex flex-wrap gap-2 pt-1">
                 {project.techStack.map((tech) => (

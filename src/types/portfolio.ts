@@ -1,21 +1,11 @@
 /**
- * @description Skill
- * @property name - 기술 이름
- * @property level - 기술 수준 (1-5)
- */
-export interface Skill {
-  name: string
-  level: number
-}
-
-/**
  * @description SkillCategory
  * @property category - 기술 카테고리
  * @property skills - 기술 목록
  */
 export interface SkillCategory {
   category: string
-  skills: Skill[]
+  skills: string[]
 }
 
 /**
@@ -53,6 +43,7 @@ export interface Project {
   highlights: string[]
   techStack: string[]
   links?: { label: string; url: string }[]
+  details?: { title: string; highlights: string[] }
 }
 
 /**
@@ -67,4 +58,10 @@ export interface Education {
   major: string
   period: string
   note?: string
+}
+
+export interface Certification {
+  name: string
+  issuer: string
+  date: string
 }

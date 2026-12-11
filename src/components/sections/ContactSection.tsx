@@ -16,8 +16,8 @@ const ContactSection = () => {
         <div className="m:grid-cols-1 grid w-full max-w-[700px] grid-cols-2 gap-4">
           <ContactCard icon={<Mail size={20} />} label="Email" value={PROFILE.email} href={`mailto:${PROFILE.email}`} />
           <ContactCard icon={<Phone size={20} />} label="Phone" value={PROFILE.phone} href={`tel:${PROFILE.phone}`} />
-          <ContactCard icon={<Github size={20} />} label="GitHub" value="github.com/gaebal-dev" href={PROFILE.github} external />
-          <ContactCard icon={<FileText size={20} />} label="Blog" value="blog.gaebal.dev" href={PROFILE.blog} external />
+          <ContactCard icon={<Github size={20} />} label="GitHub" value={PROFILE.github.replace('https://', '')} href={PROFILE.github} external />
+          <ContactCard icon={<FileText size={20} />} label="Blog" value={new URL(PROFILE.blog).hostname} href={PROFILE.blog} external />
         </div>
 
         {/* Footer */}

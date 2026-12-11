@@ -10,7 +10,7 @@ const HeroSection = () => {
 
       <div className="flex-col-center relative z-10 gap-6">
         {/* Badge */}
-        <span className="text-b14 border-p500/30 bg-p500/10 text-p400 rounded-full border px-4 py-1.5">{PROFILE.experience} Frontend Developer</span>
+        <span className="text-b14 border-p500/30 bg-p500/10 text-p400 rounded-full border px-4 py-1.5">{PROFILE.role}</span>
 
         {/* Name */}
         <h1 className="text-h48 m:text-[32px] m:leading-[40px] text-center text-white">{PROFILE.name}</h1>
