@@ -9,7 +9,7 @@ export const PROFILE = {
   blog: 'https://seungjin-le.github.io/',
   phone: '010-5574-2436',
   location: '대한민국 인천 송도동',
-  summary: 'React와 TypeScript를 중심으로 웹 서비스와 하이브리드 앱의 WebView를 개발하는 프론트엔드 개발자입니다.',
+  summary: 'React와 TypeScript를 중심으로 웹 서비스, 하이브리드 앱의 WebView, React Native·Expo 앱을 개발하는 프론트엔드 개발자입니다.',
   introduction: [
     '컴포넌트 재사용성과 유지보수성, 사용자 경험을 함께 고려해 화면을 구현합니다. 프로젝트에 맞춰 여러 프레임워크를 사용해 왔으며, 기획자·디자이너와 Figma와 Slack으로 협업했습니다.',
     '한국외식산업협회 프로젝트에서는 화면의 80% 이상을 단독으로 설계·구현했습니다. 협회·교육 사이트를 단일 레포·다중 도메인 빌드 구조로 구성하고, Tailwind CSS와 Storybook으로 공통 UI를 문서화했습니다.',
@@ -39,6 +39,9 @@ export const SKILLS: SkillCategory[] = [
       'Storybook',
       'GitHub Actions',
       'Flutter',
+      'React Native',
+      'Expo',
+      'Vite',
       'flutter_secure_storage',
       'Chart.js',
       'React-Quill',
@@ -72,8 +75,9 @@ export const EXPERIENCES: Experience[] = [
       'YEPPO 웹 프론트엔드를 담당해 얼굴 분석, 시뮬레이터, 리포트, 커뮤니티 화면을 개발·개선',
       '계정 찾기, 약관 동의, 피드 상세를 구현하고 사진 입력 UI와 로직을 공통 컴포넌트로 정리',
       '기능 단위 테스트와 Playwright E2E를 보강하고 리포트 API 지연·오류·네트워크 단절 시나리오 추가',
+      'DAICE 웹·앱 개발에 참여해 React Native·Expo와 React·TypeScript 기반 화면, 소셜 로그인, API 연동 및 배포 흐름 개선',
     ],
-    techStack: ['React', 'TypeScript', 'Zod', 'Playwright', '하이브리드 WebView'],
+    techStack: ['React', 'TypeScript', 'React Native', 'Expo', 'Vite', 'Zod', 'Playwright', '하이브리드 WebView', 'GitHub Actions'],
   },
   {
     company: '비유바움 주식회사',
@@ -111,6 +115,20 @@ export const EXPERIENCES: Experience[] = [
 ]
 
 export const PROJECTS: Project[] = [
+  {
+    title: 'DAICE AI 유형 랭킹·심리테스트 플랫폼',
+    description: 'AI 기반 유형 랭킹·심리테스트를 생성·참여·공유하고 커뮤니티와 보상 기능을 제공하는 웹·앱 서비스.',
+    period: '2026.12 (12/02부터 참여)',
+    role: '웹·앱 프론트엔드 · 테크랩스',
+    highlights: [
+      'React Native·Expo 앱과 React·TypeScript·Vite 웹의 UI 개발 및 REST API 연동, 디자인·정책 정합성 개선',
+      'Google·Kakao·Naver 소셜 로그인과 세션 처리, 피드·탐색·혜택 화면 개발',
+      '폴더블 및 데스크톱 환경의 웹·앱 QA와 회귀 테스트 보강',
+      'GitHub Actions 운영 웹 배포 및 Android AAB 배포 흐름 구성',
+    ],
+    techStack: ['React Native', 'Expo', 'React', 'TypeScript', 'Vite', 'REST API', 'GitHub Actions'],
+    links: [{ label: '사용자 웹사이트', url: 'https://user.daice.app/' }],
+  },
   {
     title: 'YEPPO AI 뷰티 서비스',
     description: '사진 기반 AI 얼굴 분석, 부위별 성형 시뮬레이션, 셀럽 스타일 믹스와 뷰티 정보를 제공하는 모바일 서비스.',
